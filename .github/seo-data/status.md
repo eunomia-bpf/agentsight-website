@@ -1,5 +1,14 @@
 # SEO status
 
+## Current cycle — 2026-11-28 (release correction expanded; preflight blocked)
+
+- Main remains `cc0fe0eafd32c32f00ccfe3f0253ffe5c3a9ab3d`; product v1.0.36 tag/master `bf7d913a74b9c3b187de60a56bbdb793b6873d22`. Public home still v1.0.35; Nov23 article accessible. No confirmed outage.
+- New release synchronization audit found a stale ETW/Windows distribution claim and shared source-pin inconsistency on Product/Pricing/Architecture. A fresh branch now separates current release commit from historical screenshot source and corrects Windows scope; six source files staged. No rendered change delivered.
+- Data: newest listed Nov23 17:05:48 UTC, three CSV fingerprints unchanged. Folder reader capped at 100 entries (full count unverified today). Preliminary 14 GA4 organic sessions/0 key events; GSC Nov16–21 6 clicks/186 impressions, Nov22 absent; page aggregation 6/209. Finalization/backfill remains human-only; Cloudflare not configured.
+- Last qualifying publication Nov23 09:51:52 PST; Nov25 09:51:52 PST deadline missed, ~71h overdue. Fifth consecutive preflight DNS failure; no PR opened because mandatory npm run verify cannot run. [Today's record](daily/2026-11-28.md) and prior four unmerged reports preserved on fresh branch. Next: build and deliver corrected release synchronization, then substantive canonical evergreen refresh. All recurring schedules untouched.
+
+---
+
 ## Current cycle — 2026-11-23 (five-provider native discovery refresh published; public CDN reader lag)
 
 - **Authority:** site `main` baseline `32f73399d904adb917c8d71432da296ddc349658`; product `master` `fbc6d91a025b561970f6e526a5c77bb07754f30a`, stable v1.0.35 at `c1574366122a90c451bca6a84713e28813ab95e2`, unchanged. SEO skill gitlink `f42128a3f05c73cf10c786a2711c488bb3a14839` matches upstream. No open SEO PR on entry.
