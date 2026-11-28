@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Eyebrow } from '@/components/PageParts';
 import { SiteShell } from '@/components/SiteShell';
-import { productCommit, site } from '@/lib/site';
+import { releaseCommit, site } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: 'Product',
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/product/' },
 };
 
-const source = `https://github.com/eunomia-bpf/agentsight/blob/${productCommit}`;
+const source = `https://github.com/eunomia-bpf/agentsight/blob/${releaseCommit}`;
 
 const fleetSignals = [
   ['Machines and sessions', 'See reachable machines plus active and stopped agent sessions before choosing one Node.'],
@@ -158,9 +158,9 @@ export default function ProductPage() {
               file, resource, or TLS detail beyond the agent-native transcript.
             </p>
             <p>
-              Native Windows support does not add an ETW/eBPF capture backend or claim Linux tracing parity.
-              The v{site.version} GitHub release publishes Linux x86_64 and aarch64 binaries; Windows builds are
-              exercised by CI and can be built from source or obtained as CI artifacts rather than a release asset.
+              Windows adds ETW process lifecycle capture for elevated, explicitly targeted top sessions, not Linux
+              file, network, or TLS tracing parity. The v{site.version} GitHub release publishes Linux x86_64
+              and aarch64 binaries and a Windows x86_64 executable with a SHA-256 checksum.
             </p>
           </div>
           <div className="detail-aside static-aside">
@@ -310,8 +310,8 @@ export default function ProductPage() {
           <Eyebrow>Primary sources</Eyebrow>
           <h2>This workflow is pinned to the released v{site.version} implementation.</h2>
           <p>
-            Last substantively reviewed on 7 September 2026. The source links below resolve against the site's
-            current AgentSight release, v{site.version} at <code>{productCommit}</code>. Container-backed session
+            Core workflow reviewed on 7 September 2026; platform and release details refreshed on 28 November 2026. The source links below resolve against the site's
+            current AgentSight release, v{site.version} at <code>{releaseCommit}</code>. Container-backed session
             routing and row-level audit provenance changed after v1.0.26, so use the exact release and source links
             below when a deployment or audit depends on a specific version.
           </p>
