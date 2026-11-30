@@ -1,5 +1,13 @@
 # SEO status
 
+## Current cycle — 2026-11-30 (new preliminary search exposure; preflight blocked)
+
+- Website main unchanged at `cc0fe0eafd32c32f00ccfe3f0253ffe5c3a9ab3d`; product master and released v1.0.36 at `bf7d913a74b9c3b187de60a56bbdb793b6873d22`. Public homepage still v1.0.35; Nov23 article publicly readable; source and static GA4 pathname-only config present, live transmission unverified. No open PR or confirmed availability incident.
+- Drive folder 136 files, newest Nov30 17:05:06.786Z. New Nov23–29 preliminary GA4 20 organic sessions / 0 key events; GSC Nov23–28 only 8 clicks / 584 date impressions, CTR 1.37%, weighted position 42.42. Prior Nov16–21 6/186, CTR 3.23%, position 10.25; no finalized comparison. New pages aggregation 8/595, MCP audit canonical 245 impressions/1 click/position 65.10. Directional exposure, not a confirmed ranking or traffic trend. Nov29 missing; new window finalization Dec2; prior window still lacks post-lag regeneration. Cloudflare not configured.
+- Priority remains six-file release synchronization, preserved on fresh branch `seo/agentsight-2026-11-30-release-preflight-blocked`. Network/DNS preflight still fails for GitHub and npm registry, npm cache empty; mandatory pre-PR verification unavailable. No PR/merge/deployment. Last qualifying publication Nov23 09:51:52 PST, deadline Nov25 missed ~120h; release sync alone does not reset. Next: build and verify candidate in network-capable environment, then exact-head delivery and separate qualifying publication. [Daily evidence](daily/2026-11-30.md). All schedules untouched.
+
+---
+
 ## Current cycle — 2026-11-29 (release sync still blocked before PR)
 
 - Main unchanged at `cc0fe0eafd32c32f00ccfe3f0253ffe5c3a9ab3d`; stable v1.0.36 confirmed, public homepage still v1.0.35. Six-file release candidate preserved on fresh branch. Nov23 article readable; built GA4 path-only config present, event receipt unverified.
