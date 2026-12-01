@@ -1,5 +1,14 @@
 # SEO status
 
+## Current cycle — 2026-12-01 (release preflight blocked; upstream tool-span export research)
+
+- **Authority:** website main `cc0fe0eafd32c32f00ccfe3f0253ffe5c3a9ab3d`; product master `23cb283e46260e5aef9f8dc1d197f4b23d8ca2ed`, 60 commits ahead of latest released v1.0.36. Actual skills gitlink equals upstream. No open PR.
+- **Data:** Drive 136 files; newest Nov30 17:05:06 UTC; three latest CSV text fingerprints unchanged. GA4 20 organic sessions / 0 key events; GSC Nov23–28 8 clicks / 584 impressions, separate pages 8 / 595. Not finalized, Nov29 missing; no new trend. Apps Script backfill remains external; Cloudflare not configured.
+- **New source research:** master OTel exporter differentiates model-request tool events from completed execute_tool spans, links pending rows to chat spans by synthetic call ID, and bounds pending call groups. Late linked rows need a matching call export; no claim of measured loss. Released v1.0.36 does not emit tool spans. Candidate existing system-boundary evergreen refresh, not a new URL; no publication today.
+- **Production and clock:** home v1.0.35, Nov23 article accessible; static marker unchanged. No confirmed availability incident. Last qualifying Nov23 09:51:52 PST; Nov25 deadline missed, approximately 144h overdue. Network DNS failure and empty npm cache still prevent mandatory pre-PR verification. Six-file release sync and prior records preserved on fresh branch; no PR/merge/deployment. [Daily evidence](daily/2026-12-01.md). All schedules untouched.
+
+---
+
 ## Current cycle — 2026-11-30 (new preliminary search exposure; preflight blocked)
 
 - Website main unchanged at `cc0fe0eafd32c32f00ccfe3f0253ffe5c3a9ab3d`; product master and released v1.0.36 at `bf7d913a74b9c3b187de60a56bbdb793b6873d22`. Public homepage still v1.0.35; Nov23 article publicly readable; source and static GA4 pathname-only config present, live transmission unverified. No open PR or confirmed availability incident.
