@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { Eyebrow } from '@/components/PageParts';
 import { SiteShell } from '@/components/SiteShell';
-import { productCommit, site } from '@/lib/site';
+import { releaseCommit, site } from '@/lib/site';
 import styles from './pricing.module.css';
 
 export const metadata: Metadata = {
@@ -151,12 +151,12 @@ export default function PricingPage() {
           <h2>Pricing state is pinned to the released Controller.</h2>
           <p>
             Last substantively reviewed on 7 September 2026. The source links below resolve against the site's
-            current AgentSight release, v{site.version} at <code>{productCommit}</code>. The current catalog and
+            current AgentSight release, v{site.version} at <code>{releaseCommit}</code>. The current catalog and
             hosted-preview switch are defined in Controller source.
           </p>
           <ul>
-            <li><a href={`https://github.com/eunomia-bpf/agentsight/blob/${productCommit}/controller/src/access.ts`}>v{site.version} plan catalog and hosted-preview access model</a></li>
-            <li><a href={`https://github.com/eunomia-bpf/agentsight/blob/${productCommit}/controller/README.md`}>v{site.version} Controller architecture, plans, and deployment notes</a></li>
+            <li><a href={`https://github.com/eunomia-bpf/agentsight/blob/${releaseCommit}/controller/src/access.ts`}>v{site.version} plan catalog and hosted-preview access model</a></li>
+            <li><a href={`https://github.com/eunomia-bpf/agentsight/blob/${releaseCommit}/controller/README.md`}>v{site.version} Controller architecture, plans, and deployment notes</a></li>
           </ul>
         </div>
       </section>
