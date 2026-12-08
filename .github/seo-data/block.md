@@ -1,5 +1,13 @@
 # Human-only blockers
 
+## Latest evidence — 2026-12-07
+
+Drive has 144 files, eight new preliminary Nov30–Dec6 exports, newest Dec7 17:05:05 UTC; Dec6 missing from GSC date grouping (8 clicks / 773 impressions). Prior Nov23–29 remains unchanged after Dec2 finalization boundary, missing Nov29. Authorized Apps Script operator must regenerate after lag and backfill incomplete windows, verify coverage and source identity; do not impute absent dates as zero. This extends the existing exporter blocker.
+
+## Latest evidence — 2026-12-04
+
+Full paginated Drive listing confirms 136 files, newest modification 2026-11-30 17:05:06 UTC. The November 23–29 family has not been regenerated after the December 2 finalization boundary. GSC date rows still end November 28 (8 clicks / 584 impressions); the separate page grouping is 8 / 595. GA4 organic landing export remains preliminary (20 sessions / 0 key events). The missing date is not zero. The authorized external Apps Script operator must repair post-lag regeneration and historical backfill, retaining preliminary snapshots and validating full date coverage and source identity. This is the existing external blocker, not a new traffic finding.
+
 ## Latest evidence — 2026-11-23
 
 The exact configured Google Drive folder now contains **128 files**, up from 120, with the new November 16–22 family created **2026-11-23**, before its November 25 three-day finalization boundary. New GA4 organic rows total **14 sessions / 0 key events** (preliminary); new GSC date rows cover **November 16–21 only**, **6 clicks / 186 impressions**, missing November 22. A separate GSC page grouping reports **6 clicks / 209 impressions**. The prior November 9–15 family has not been regenerated after its November 18 finalization date and remains missing November 15. This is *continuing export-finalization/backfill failure*, not a measured change in completed-week traffic.
