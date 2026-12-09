@@ -1,4 +1,4 @@
 :HL["/_next/static/chunks/3qsftj3dl-hsh.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":{"n":"slug","t":"d","k":"codex-observability","s":["architecture","blog","changelog","compare","guides","integrations","pricing","product","releases","security","use-cases"]},"h":65600,"c":"$Q2"}]]
-0:{"b":"agentsight-39f022acd2ae45160e56d6ca","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+1:[["children",{"s":{"n":"slug","t":"d","k":"codex-observability","s":["architecture","blog","changelog","compare","guides","integrations","pricing","product","releases","security","use-cases"]},"h":131136,"c":"$Q2"}]]
+0:{"b":"agentsight-314788ebae9ea874353f6230","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
