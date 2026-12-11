@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { Eyebrow } from '@/components/PageParts';
 import { SiteShell } from '@/components/SiteShell';
-import { productCommit, site } from '@/lib/site';
+import { releaseCommit, site } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: 'Architecture',
@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/architecture/' },
 };
 
-const productSource = `https://github.com/eunomia-bpf/agentsight/blob/${productCommit}`;
+const productSource = `https://github.com/eunomia-bpf/agentsight/blob/${releaseCommit}`;
 
 const planes = [
   ['Node data plane', 'The AgentSight Node captures, stores, and serves detailed runtime data. Sessions, snapshots, prompts, process activity, source-reported usage metadata, and other detailed records remain authoritative on the Node.'],
@@ -93,7 +93,7 @@ export default function ArchitecturePage() {
           <div className="section-heading">
             <div><Eyebrow>The data boundary</Eyebrow><h2>Three planes, with Nodes authoritative for detailed runtime data.</h2></div>
             <p>
-              This page describes the released v{site.version} implementation at <code>{productCommit.slice(0, 12)}</code>.
+              This page describes the released v{site.version} implementation at <code>{releaseCommit.slice(0, 12)}</code>.
               It distinguishes shipped behavior from design ideas and explicit follow-up work in the repository.
             </p>
           </div>
@@ -375,7 +375,7 @@ export default function ArchitecturePage() {
           <h2>Architecture claims are pinned to the released implementation.</h2>
           <p>
             Last substantively reviewed on 7 September 2026. The source links below resolve against the site's
-            current AgentSight release, v{site.version} at <code>{productCommit}</code>.
+            current AgentSight release, v{site.version} at <code>{releaseCommit}</code>.
           </p>
           <ul>{sources.map(([label, href]) => <li key={href}><a href={href}>{label}</a></li>)}</ul>
         </div>
