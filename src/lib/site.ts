@@ -1,3 +1,6 @@
+export const releaseCommit = 'bf7d913a74b9c3b187de60a56bbdb793b6873d22';
+
+// Historical screenshot and example source; not the current release commit.
 export const productCommit = 'c1574366122a90c451bca6a84713e28813ab95e2';
 
 export const site = {
@@ -9,9 +12,9 @@ export const site = {
   websiteRepository: 'https://github.com/eunomia-bpf/agentsight-website',
   docs: 'https://eunomia.dev/agentsight/',
   demo: 'https://app.agentsight.us/',
-  version: '1.0.35',
-  releaseDate: '2026-10-23',
-  releaseUrl: 'https://github.com/eunomia-bpf/agentsight/releases/tag/v1.0.35',
+  version: '1.0.36',
+  releaseDate: '2026-11-26',
+  releaseUrl: 'https://github.com/eunomia-bpf/agentsight/releases/tag/v1.0.36',
   productCommit,
   assetBase: `https://raw.githubusercontent.com/eunomia-bpf/agentsight/${productCommit}`,
 } as const;
