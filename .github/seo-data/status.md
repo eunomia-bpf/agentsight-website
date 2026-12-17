@@ -1,5 +1,168 @@
 # SEO status
 
+## Current cycle — 2026-12-17 (preflight blocked; new brand-overlap signal)
+
+- Main `94e0a941ef977925dcc315ce0c19ecee81dbb412`, product master `23cb283e`, stable v1.0.36 unchanged; site still v1.0.35. Exact-main CI #49712801698 and deployment #49712801557 successful, source marker matches. Home and Nov23 article readable; static robots, sitemap and GA4 path-only configuration inspected, live GA4 receipt unverified. Upstream skills main unchanged; direct gitlink check unavailable.
+- Drive 152 files, latest Dec14 17:05:26 UTC; three checksums unchanged, Dec13 GSC date still missing after Dec16 lag boundary. No finalized data change. Apps Script regeneration/backfill remains external; Cloudflare not configured.
+- New search observation: Alibaba Cloud Linux [AgentSight documentation](https://www.alibabacloud.com/help/en/alinux/how-to-use-agentsight), updated Dec11, describes overlapping eBPF observability with different command/service packaging. No verified link or affiliation with Eunomia; monitor brand ambiguity without inferring traffic or ranking effect.
+- GitHub/npm DNS preflight still blocked; cache empty. Required npm run verify unavailable. Last qualifying Nov23 09:51:52 PST; ~528h overdue. Preserve candidate, no PR/merge/deployment. [Daily evidence](daily/2026-12-17.md). Schedules untouched.
+
+---
+
+## Current cycle — 2026-12-16 (dependency updates deployed; release preflight blocked)
+
+- Main `94e0a941ef977925dcc315ce0c19ecee81dbb412` advanced two dependency-only commits; exact-main CI and publish succeeded, deployed source marker matches. Product master unchanged, v1.0.36 vs public v1.0.35; shared skill gitlink matches upstream. No open PRs or confirmed outage.
+- Drive 152 files, latest CSV fingerprints and date coverage unchanged; Dec7–13 family reaches finalization boundary Dec16 without regeneration, missing Dec13 GSC. Prior preliminary finding unchanged. Authorized Apps Script repair still required; GA4 static path-only config present, actual receipt unverified.
+- Local DNS/checkout failure and empty npm cache prevent required pre-PR verify. Preserve six existing source patches and prior reports on fresh recovery branch based on new main, keeping dependency changes. No candidate PR/merge/deploy. ~551h elapsed, ~503h overdue, 23rd blocked cycle. [Daily evidence](daily/2026-12-16.md). All recurring schedules unchanged.
+
+---
+
+## Current cycle — 2026-12-15 (release preflight blocked, unchanged preliminary exports)
+
+- Website main and deployed source `5adc0a904de9b4ca6831a299170787fae03d510b`; product master unchanged, latest v1.0.36 vs public v1.0.35; exact-main CI and publication successful. Shared skill gitlink matches upstream. No open PRs.
+- Drive 152 files; newest three CSV SHA-256 metadata and covered dates unchanged. Dec7–13 family preliminary, missing Dec13 GSC date, finalization boundary Dec16. Prior incomplete exports still require authorized Apps Script regeneration. GA4 static policy present; runtime receipt unverified. No new data finding or confirmed production incident.
+- GitHub/npm DNS still unavailable locally, empty npm cache; required pre-PR verify cannot run. Preserve six release-sync patches and prior reports on fresh recovery branch; no PR/merge/deploy. Approximately 528h elapsed, 480h overdue, 22nd blocked cycle. [Daily evidence](daily/2026-12-15.md). All recurring schedules unchanged.
+
+---
+
+## Current cycle — 2026-12-14 (new preliminary decline; recovery only)
+
+- Main `5adc0a904de9b4ca6831a299170787fae03d510b` and production marker match, CI/publish successful; product stable v1.0.36, website v1.0.35, skills unchanged. Public home and Nov23 article readable; GA4 receipt and direct public robots/sitemap unverified.
+- Drive 152 files (+8), newest Dec7–13 family preliminary, Dec13 missing GSC; Nov30–Dec6 still lacks Dec6 and post-lag refresh. Equal six-date GSC impressions 773→298 (-61.4%), clicks 8→2, CTR 1.03%→0.67%, weighted position 38.71→15.32 (mix-sensitive); GA4 organic sessions 12→9, zero key events both. MCP audit page impressions 241→40; no finalized trend or confirmed indexing incident. External Apps Script blocker unchanged.
+- Twenty-first blocked preflight; ~455h beyond content deadline. DNS/checkout failure and empty npm cache, mandatory pre-PR verify unavailable. Retain six release-sync files and earlier recovery records, no PR/merge/deploy. [Daily evidence](daily/2026-12-14.md). No schedule or protected-control changes.
+
+---
+
+## Current cycle — 2026-12-13 (recovery only; pre-PR build blocked)
+
+- Main `5adc0a904de9b4ca6831a299170787fae03d510b` and production marker match; CI and publication successful. Product latest stable v1.0.36, homepage still v1.0.35; skills unchanged. Live home and Nov23 article readable; GA4 event receipt and public robots/sitemap unverified.
+- Drive 144 files; newest three CSV checksums unchanged, Nov30–Dec6 GSC missing Dec6 and no post-lag export. No finalized comparison; Apps Script blocker unchanged.
+- Twentieth consecutive blocked cycle; approximately 432h past Nov25 09:51:52 PST content deadline. GitHub/npm DNS resolution failed and npm cache empty; preserve six release-sync files and earlier recovery records. No PR or deployment; pre-PR verify not waived. [Daily evidence](daily/2026-12-13.md). No scheduling or protected-control modifications.
+
+---
+
+## Current cycle — 2026-12-12 (recovery only; pre-PR build blocked)
+
+- Main `5adc0a904de9b4ca6831a299170787fae03d510b` and production marker match; CI and publication successful. Product latest stable v1.0.36, homepage still v1.0.35; skills unchanged. Live homepage and Nov23 article readable; GA4 event receipt and public robots/sitemap unverified.
+- Drive 144 files; newest three CSV checksums unchanged, Nov30–Dec6 GSC missing Dec6 and no post-lag export. No finalized comparison; Apps Script blocker unchanged.
+- Nineteenth consecutive blocked cycle; approximately 407h past the Nov25 09:51:52 PST content deadline. GitHub/npm DNS resolution failed and npm cache empty; preserve six release-sync files and earlier recovery records. No PR or deployment; pre-PR verify not waived. [Daily evidence](daily/2026-12-12.md). No scheduling or protected-control modifications.
+
+---
+
+## Current cycle — 2026-12-11 (release preflight remains blocked)
+
+- Main `5adc0a904de9b4ca6831a299170787fae03d510b` unchanged, exact-source CI #48221794840 and Publish #48221794819 succeeded; site marker matches. Product master `23cb283e`, latest stable v1.0.36, website v1.0.35. Skill gitlink matches upstream. Public home and Nov23 article readable; generated GA4 path-only present, actual receipt unverified. Static robots/sitemap verified.
+- Drive 144 files, newest Dec7, three CSV SHA-256 values unchanged. Nov30–Dec6 still lacks Dec6 GSC row and post-lag re-export. No finalized trend; Apps Script blocker unchanged; Cloudflare not configured.
+- Eighteenth blocked preflight: GitHub/npm registry DNS failure and empty npm cache. Preserve six release-sync files and previous records; no PR/merge/deploy. Last qualifying Nov23 09:51:52 PST, ~432h elapsed / ~384h overdue. [Daily evidence](daily/2026-12-11.md). Recovery only. Schedules unchanged.
+
+---
+
+## Current cycle — 2026-12-10 (release preflight remains blocked)
+
+- Main `5adc0a904de9b4ca6831a299170787fae03d510b` unchanged, exact-source CI #48221794840 and Publish #48221794819 succeeded; site marker matches. Product master `23cb283e`, latest stable v1.0.36, website v1.0.35. Skill gitlink matches upstream. Public home and Nov23 article readable; generated GA4 path-only present, actual receipt unverified. Public robots/sitemap reader unavailable, static artifacts verified.
+- Drive 144 files, newest Dec7, three CSV SHA-256 values unchanged. Nov30–Dec6 still lacks Dec6 GSC row and post-lag re-export. No finalized trend; Apps Script blocker unchanged; Cloudflare not configured.
+- Seventeenth blocked preflight: GitHub/npm registry DNS failure and empty npm cache. Preserve six release-sync files and previous records; no PR/merge/deploy. Last qualifying Nov23 09:51:52 PST, ~408h elapsed / ~360h overdue. [Daily evidence](daily/2026-12-10.md). Recovery only. Schedules unchanged.
+
+---
+
+## Current cycle — 2026-12-09 (release preflight blocked; latest export still incomplete at finalization boundary)
+
+- Main `5adc0a904de9b4ca6831a299170787fae03d510b` (Next.js 16.5.0), exact-source CI #48221794840 and Publish #48221794819 succeeded, site marker matches. Product master `23cb283e`, stable v1.0.36, website v1.0.35. Skill gitlink matches upstream. Public homepage and Nov23 article readable; GA4 static path-only present, receipt unverified.
+- Drive 144 files; newest Dec7. Nov30–Dec6 now reaches three-day finalization boundary but no regenerated export, GSC Dec6 missing. No finalized trend; Apps Script backfill blocker remains. Cloudflare not configured.
+- Sixteenth blocked preflight: DNS and empty npm cache; preserve six release-sync files and previous records without overwriting dependency update. No PR/merge/deploy. Last qualifying Nov23 09:51:52 PST; ~384h elapsed / ~336h overdue. [Daily evidence](daily/2026-12-09.md). Recovery only, not delivered. Schedules unchanged.
+
+---
+
+## Current cycle — 2026-12-08 (release preflight remains blocked)
+
+- Main `690af38c1f73c5490db023436cd81d8101b3e2a0`, product master `23cb283e`, stable v1.0.36, production still v1.0.35. Exact-main CI and deploy successful; published source marker matches main; source and generated GA4 path-only configuration intact, event receipt unverified. Public homepage and Nov23 article readable; no confirmed outage. Upstream skills unchanged; direct gitlink retrieval unavailable.
+- Drive 144 files unchanged, latest three CSV fingerprints match Dec7. Nov30–Dec6 preliminary, missing Dec6 GSC date; prior Nov23–29 still not regenerated. No finalized trend or new analysis trigger. External exporter blocker remains; Cloudflare not configured.
+- Local build DNS and empty cache block pre-PR `npm run verify` for fifteenth cycle; retain six release-sync files and earlier reports, no PR/merge/deploy. Last qualifying publication Nov23 09:51:52 PST; ~359h elapsed / ~311h overdue. No SLO reset. [Daily record](daily/2026-12-08.md). Recovery evidence only, not on main. No schedule change.
+
+---
+
+## Current cycle — 2026-12-07 (release preflight blocked; new preliminary exports)
+
+- Main `690af38c1f73c5490db023436cd81d8101b3e2a0`, product master and pinned skill unchanged; v1.0.36 latest release, live v1.0.35. Exact-main CI and production success, source SHA matches; no confirmed availability incident. GA4 static path-only configuration verified, receipt unverified.
+- Drive 144 files (+8), latest Nov30–Dec6 preliminary, Dec6 missing; prior Nov23–29 still incomplete. GSC six-date impressions 584→773 (+32.4%), clicks 8→8; GA4 organic sessions 20→12, zero key events both. No finalized comparison. External Apps Script backfill remains blocked.
+- Preflight DNS failure and empty npm cache persist (day 14); preserve six-file release candidate, no PR/merge/deploy. Last qualifying publication Nov23 09:51:52 PST; ~335h elapsed, ~287h overdue. [Daily evidence](daily/2026-12-07.md). All recurring schedules unchanged.
+
+---
+
+## Current cycle — 2026-12-06 (release preflight remains blocked)
+
+- Website main `690af38c1f73c5490db023436cd81d8101b3e2a0`, product master `23cb283e46260e5aef9f8dc1d197f4b23d8ca2ed`, stable v1.0.36 and actual shared skills unchanged. Exact-main CI #47238915611 and production #47238915768 successful; site source marker matches. Public home v1.0.35; Nov23 article readable. GA4 source/static path-only configuration present; live transmission unverified.
+- Full paginated Drive count 136; latest Nov23–29 exports unchanged by content fingerprint, GSC Nov29 absent; no finalized comparison. Authorized Apps Script regeneration/backfill remains outstanding.
+- DNS/checkout failure and empty npm cache prevent mandatory pre-PR verification. Preserve six-file release candidate and prior records; no PR, merge or deployment. Last qualifying Nov23 09:51:52 PST; approximately 311h elapsed / 263h overdue. [Daily evidence](daily/2026-12-06.md). Recurring schedules untouched.
+
+---
+
+## Current cycle — 2026-12-05 (release preflight remains blocked)
+
+- Website main `690af38c1f73c5490db023436cd81d8101b3e2a0`, product master `23cb283e46260e5aef9f8dc1d197f4b23d8ca2ed`, stable v1.0.36 and shared skills unchanged. Exact-main CI #47238915611 and production #47238915768 successful, site source marker matches. Public home still v1.0.35; Nov23 article accessible. GA4 source/static path-only configuration present; live event transmission unverified.
+- Full paginated Drive count 136; latest Nov23–29 exports unchanged by content fingerprint, GSC Nov29 absent. No finalized comparison; authorized Apps Script regeneration/backfill remains outstanding.
+- Local DNS/checkout failure and empty npm cache still prevent mandatory pre-PR verification. Preserve six-file release candidate and prior pending records on current main; no PR, merge, or deployment. Last qualifying Nov23 09:51:52 PST; approximately 287h elapsed / 239h overdue. [Daily evidence](daily/2026-12-05.md). Recurring schedules untouched.
+
+---
+
+## Current cycle — 2026-12-04 (release preflight blocked; dependency deployment verified)
+
+- Main `690af38c1f73c5490db023436cd81d8101b3e2a0` advanced via dependency PR #213; exact-main CI #47238915611 and production #47238915768 successful, source marker matches. Product master `23cb283e46260e5aef9f8dc1d197f4b23d8ca2ed` and stable v1.0.36 unchanged; public home still v1.0.35. No confirmed outage; GA4 runtime transmission not independently verified.
+- Full paginated Drive count 136; latest Nov23–29 exports unchanged, GSC Nov29 absent, no finalized trend. External Apps Script action remains outstanding.
+- DNS/checkout failure and empty npm cache prevent mandatory pre-PR verification. Preserve candidate and prior records on current main without dependency regression; no PR, merge or deploy. Last qualifying Nov23 09:51:52 PST; ~264h elapsed / ~216h overdue. [Daily evidence](daily/2026-12-04.md). Schedules unchanged.
+
+---
+
+## Current cycle — 2026-12-03 (release preflight blocked)
+
+- Main `686ed93efe2d7cd5962fe8d8d0408536f1217095`, product master `23cb283e46260e5aef9f8dc1d197f4b23d8ca2ed`, stable v1.0.36 unchanged; live home still v1.0.35. Exact-main CI/publish success and site source marker rechecked; no confirmed outage.
+- Latest visible Nov23–29 analytics fingerprints unchanged; GSC Nov29 absent; no finalized comparison. Folder reader capped at 100 children; total count unverified. Apps Script external backfill remains outstanding.
+- Local DNS/checkout fail; npm cache empty. Required pre-PR verify unavailable; retain six-file candidate and historical records, no PR/merge/deploy. Last qualifying publication Nov23 09:51:52 PST; ~240h elapsed / ~192h overdue. [Daily evidence](daily/2026-12-03.md). Schedules untouched.
+
+---
+
+## Current cycle — 2026-12-02 (blocked release candidate; dependency-only deployment verified)
+
+- Website main `686ed93efe2d7cd5962fe8d8d0408536f1217095` advanced through unrelated dependency PR #212; exact-source static deployment #46899998904 and Website CI #46899998747 successful, site marker matches. Public homepage still v1.0.35, five-provider article readable. Product master unchanged at `23cb283e`; stable v1.0.36 unchanged. Actual shared skills pointer unchanged; no open SEO PR.
+- Drive 136 files, three CSV fingerprints unchanged. Nov23–29 reaches three-day finalization date today but no regenerated export and Nov29 absent; preliminary metrics unchanged, external Apps Script backfill remains human-only. No new reliable traffic conclusion.
+- Last qualifying Nov23 09:51:52 PST; 48-hour deadline missed by approximately 168 hours. Mandatory local npm verification still blocked by GitHub/npm DNS failure and empty cache. Six release-sync source files and prior daily records preserved on a fresh branch atop current main without touching dependency files; no PR or publication. [Daily record](daily/2026-12-02.md). Schedules unchanged.
+
+---
+
+## Current cycle — 2026-12-01 (release preflight blocked; upstream tool-span export research)
+
+- **Authority:** website main `cc0fe0eafd32c32f00ccfe3f0253ffe5c3a9ab3d`; product master `23cb283e46260e5aef9f8dc1d197f4b23d8ca2ed`, 60 commits ahead of latest released v1.0.36. Actual skills gitlink equals upstream. No open PR.
+- **Data:** Drive 136 files; newest Nov30 17:05:06 UTC; three latest CSV text fingerprints unchanged. GA4 20 organic sessions / 0 key events; GSC Nov23–28 8 clicks / 584 impressions, separate pages 8 / 595. Not finalized, Nov29 missing; no new trend. Apps Script backfill remains external; Cloudflare not configured.
+- **New source research:** master OTel exporter differentiates model-request tool events from completed execute_tool spans, links pending rows to chat spans by synthetic call ID, and bounds pending call groups. Late linked rows need a matching call export; no claim of measured loss. Released v1.0.36 does not emit tool spans. Candidate existing system-boundary evergreen refresh, not a new URL; no publication today.
+- **Production and clock:** home v1.0.35, Nov23 article accessible; static marker unchanged. No confirmed availability incident. Last qualifying Nov23 09:51:52 PST; Nov25 deadline missed, approximately 144h overdue. Network DNS failure and empty npm cache still prevent mandatory pre-PR verification. Six-file release sync and prior records preserved on fresh branch; no PR/merge/deployment. [Daily evidence](daily/2026-12-01.md). All schedules untouched.
+
+---
+
+## Current cycle — 2026-11-30 (new preliminary search exposure; preflight blocked)
+
+- Website main unchanged at `cc0fe0eafd32c32f00ccfe3f0253ffe5c3a9ab3d`; product master and released v1.0.36 at `bf7d913a74b9c3b187de60a56bbdb793b6873d22`. Public homepage still v1.0.35; Nov23 article publicly readable; source and static GA4 pathname-only config present, live transmission unverified. No open PR or confirmed availability incident.
+- Drive folder 136 files, newest Nov30 17:05:06.786Z. New Nov23–29 preliminary GA4 20 organic sessions / 0 key events; GSC Nov23–28 only 8 clicks / 584 date impressions, CTR 1.37%, weighted position 42.42. Prior Nov16–21 6/186, CTR 3.23%, position 10.25; no finalized comparison. New pages aggregation 8/595, MCP audit canonical 245 impressions/1 click/position 65.10. Directional exposure, not a confirmed ranking or traffic trend. Nov29 missing; new window finalization Dec2; prior window still lacks post-lag regeneration. Cloudflare not configured.
+- Priority remains six-file release synchronization, preserved on fresh branch `seo/agentsight-2026-11-30-release-preflight-blocked`. Network/DNS preflight still fails for GitHub and npm registry, npm cache empty; mandatory pre-PR verification unavailable. No PR/merge/deployment. Last qualifying publication Nov23 09:51:52 PST, deadline Nov25 missed ~120h; release sync alone does not reset. Next: build and verify candidate in network-capable environment, then exact-head delivery and separate qualifying publication. [Daily evidence](daily/2026-11-30.md). All schedules untouched.
+
+---
+
+## Current cycle — 2026-11-29 (release sync still blocked before PR)
+
+- Main unchanged at `cc0fe0eafd32c32f00ccfe3f0253ffe5c3a9ab3d`; stable v1.0.36 confirmed, public homepage still v1.0.35. Six-file release candidate preserved on fresh branch. Nov23 article readable; built GA4 path-only config present, event receipt unverified.
+- Latest Drive CSV fingerprints unchanged; incomplete Nov16–22 exports. Full count not verified; no new finalized data. Apps Script repair unchanged; Cloudflare not configured.
+- Sixth consecutive local preflight block: GitHub/npm DNS unavailable and npm cache empty. Required npm run verify not run. No PR or deployment. Nov25 09:51:52 PST content deadline missed, nearly 96h overdue. [Daily evidence](daily/2026-11-29.md). Schedules untouched.
+
+---
+
+## Current cycle — 2026-11-28 (release correction expanded; preflight blocked)
+
+- Main remains `cc0fe0eafd32c32f00ccfe3f0253ffe5c3a9ab3d`; product v1.0.36 tag/master `bf7d913a74b9c3b187de60a56bbdb793b6873d22`. Public home still v1.0.35; Nov23 article accessible. No confirmed outage.
+- New release synchronization audit found a stale ETW/Windows distribution claim and shared source-pin inconsistency on Product/Pricing/Architecture. A fresh branch now separates current release commit from historical screenshot source and corrects Windows scope; six source files staged. No rendered change delivered.
+- Data: newest listed Nov23 17:05:48 UTC, three CSV fingerprints unchanged. Folder reader capped at 100 entries (full count unverified today). Preliminary 14 GA4 organic sessions/0 key events; GSC Nov16–21 6 clicks/186 impressions, Nov22 absent; page aggregation 6/209. Finalization/backfill remains human-only; Cloudflare not configured.
+- Last qualifying publication Nov23 09:51:52 PST; Nov25 09:51:52 PST deadline missed, ~71h overdue. Fifth consecutive preflight DNS failure; no PR opened because mandatory npm run verify cannot run. [Today's record](daily/2026-11-28.md) and prior four unmerged reports preserved on fresh branch. Next: build and deliver corrected release synchronization, then substantive canonical evergreen refresh. All recurring schedules untouched.
+
+---
+
 ## Current cycle — 2026-11-23 (five-provider native discovery refresh published; public CDN reader lag)
 
 - **Authority:** site `main` baseline `32f73399d904adb917c8d71432da296ddc349658`; product `master` `fbc6d91a025b561970f6e526a5c77bb07754f30a`, stable v1.0.35 at `c1574366122a90c451bca6a84713e28813ab95e2`, unchanged. SEO skill gitlink `f42128a3f05c73cf10c786a2711c488bb3a14839` matches upstream. No open SEO PR on entry.
