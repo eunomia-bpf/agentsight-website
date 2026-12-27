@@ -1,5 +1,13 @@
 # SEO status
 
+## Current cycle — 2026-12-27 (preflight blocked; no new material data)
+
+- Website main `8dc5bab0`, product master `23cb283e`, stable v1.0.36; public home still v1.0.35. Main CI and exact-source publication successful; static robots, sitemap and GA4 path-only source checks pass, independent robots/sitemap and live event receipt unverified. No new confirmed incident.
+- Exact Drive folder 160 files, newest December 21 17:05:06 UTC; all three latest CSV provider SHA-256 unchanged. December 14–20 exports remain preliminary, December 20 missing in GSC dates. No new finalized finding. Exporter post-lag regeneration/backfill still requires external operator.
+- GitHub and npm DNS errors independently reproduced, empty npm cache. Required pre-PR npm run verify cannot execute. Preserve existing six-file release candidate and historical records, fresh branch from unchanged main; no PR, merge, deployment or SLO reset. Last qualifying publication Nov 23 09:51:52 PST; deadline Nov 25 09:51:52 PST, about 768 hours overdue. [Daily evidence](daily/2026-12-27.md). No protected control-plane or recurring schedule changes.
+
+---
+
 ## Current cycle — 2026-12-26 (preflight blocked)
 
 - Current main `8dc5bab05bdbde0ccbf92d793bfb92c4efcd6d1d`, product master `23cb283e`, stable v1.0.36, actual skill gitlink and production source unchanged. Exact-main CI and publication successful. Public homepage remains v1.0.35; November 23 five-provider article readable. Generated robots, sitemap, canonical and GA4 path-only checked; direct public robots/sitemap and browser GA4 receipt unverified.
