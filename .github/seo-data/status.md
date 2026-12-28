@@ -1,5 +1,13 @@
 # SEO status
 
+## Current cycle — 2026-12-28 (new preliminary exports; release preflight blocked)
+
+- Exact configured Drive folder: 168 files (+8); newest 2026-12-28T17:05:28.218Z. New Dec21–27 family generated Dec28 before Dec30 finalization; GSC dates cover Dec21–26 only (Dec27 absent). Six-day directional comparison against Dec14–19: 6 vs 4 clicks, 341 vs 384 impressions, 1.76% vs 1.04% CTR, impression-weighted position 8.45 vs 24.54. Separate page grouping: 6/352 vs 4/403 clicks/impressions; new homepage 5/77 and Claude Code integration 1/2. GA4 organic landing sessions 13 vs 12, zero key events in both; newest homepage 12 sessions and integration 1. Neither week is finalized; no causal ranking or completed-week trend, no missing-day imputation. Prior family hashes unchanged; prior Dec20 still absent.
+- Website and product heads unchanged; v1.0.36 authoritative, live v1.0.35. Main CI and publication successful; static source marker matches, shared skill gitlink directly verified unchanged. Public article readable; robots/sitemap direct fetch and GA4 event receipt remain unverified. No new confirmed incident.
+- DNS preflight failure persists; npm verify not run, no PR/merge/deployment. Pending six-file factual repair retained on fresh branch; 48-hour content SLO approximately 791 hours overdue. External exporter regeneration/backfill still required. [Daily evidence](daily/2026-12-28.md). Recurring schedules unchanged.
+
+---
+
 ## Current cycle — 2026-12-27 (preflight blocked; no new material data)
 
 - Website main `8dc5bab0`, product master `23cb283e`, stable v1.0.36; public home still v1.0.35. Main CI and exact-source publication successful; static robots, sitemap and GA4 path-only source checks pass, independent robots/sitemap and live event receipt unverified. No new confirmed incident.
