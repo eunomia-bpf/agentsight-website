@@ -1,5 +1,13 @@
 # SEO status
 
+## Current cycle — 2026-12-30 (export finalization date reached; preflight blocked)
+
+- Main `8dc5bab0`, product master `23cb283e`, stable v1.0.36, public v1.0.35. Exact-main CI/publish succeeded; site marker matches; pinned skills current. Public homepage and five-provider article readable. No confirmed new incident.
+- Drive 168 files; all three latest CSV SHA-256 unchanged. Dec21–27 family reached Dec30 finalization date without regeneration as of morning; GSC Dec27 absent. No finalized trend. Apps Script repair/backfill remains external.
+- GitHub/npm DNS failure and empty npm cache reproduced. Mandatory pre-PR verify blocked. Preserve pending six-file release sync and reports, no PR/merge/deployment. Content SLO approximately 839 hours overdue. [Daily evidence](daily/2026-12-30.md). Recurring schedules unchanged.
+
+---
+
 ## Current cycle — 2026-12-29 (preflight blocked)
 
 - Website main unchanged `8dc5bab0`, product master unchanged `23cb283e`, stable v1.0.36; public v1.0.35 persists. Exact-main CI and publish successful; site source marker matches. Shared skills current. No new confirmed incident.

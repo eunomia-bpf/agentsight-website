@@ -1,5 +1,9 @@
 # Human-only blockers
 
+## Latest evidence — 2026-12-30
+
+Exact Drive folder still 168 files; Dec21–27 family generated Dec28 before configured Dec30 finalization, unchanged at morning check, and GSC dates still omit Dec27. No post-lag regenerated snapshot was observed. The authorized external Apps Script operator must implement regeneration and historical backfill, retain preliminary copies, and verify identity and complete date coverage. No missing rows are imputed as zero.
+
 ## Latest evidence — 2026-12-24
 
 - External Apps Script exporter still creates weekly exports before the three-day lag and never regenerated Dec14–20 after Dec23: six GSC date rows, Dec20 absent; 160 total files, newest Dec21 17:05:06.824Z. Authorized exporter operator must regenerate after lag and backfill; preserve preliminary snapshots. No finalized comparison.
